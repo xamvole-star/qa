@@ -1,26 +1,77 @@
 {
   "base": {
-    "project": "lssn16_18",
-    "environment": "Jenkins",
-    "comment": "Автоматизированное тестирование",
-    "reportLink": "http://localhost:8080/job/test-01/lastBuild/allure/",
+    "project": "qa_all_test",
+    "environment": "",
+    "comment": "",
     "language": "ru",
     "allureFolder": "allure-report/",
     "allureResultsFolder": "allure-results/",
     "enableChart": true,
     "darkMode": false,
-    "enableSuitesPublishing": true,
     "chart": {
+      "profile": "kit",
       "mode": "collage",
-      "panels": [
-        ["pie"]
+      "layout": "free",
+      "width": 1410,
+      "height": 1080,
+      "headerHeight": 19,
+      "cardGap": 7,
+      "tilePad": 0,
+      "gridCols": 10,
+      "gridRows": 10,
+      "items": [
+        {
+          "type": "currentStatus",
+          "x": 0,
+          "y": 0,
+          "w": 4,
+          "h": 4
+        },
+        {
+          "type": "durationDynamics",
+          "x": 4,
+          "y": 0,
+          "w": 6,
+          "h": 4
+        },
+        {
+          "type": "testingPyramid",
+          "x": 0,
+          "y": 4,
+          "w": 3,
+          "h": 3
+        },
+        {
+          "type": "durations",
+          "x": 3,
+          "y": 4,
+          "w": 4,
+          "h": 3,
+          "groupBy": "layer"
+        },
+        {
+          "type": "testsTable",
+          "x": 7,
+          "y": 4,
+          "w": 3,
+          "h": 4,
+          "id": "testsTable"
+        }
       ],
-      "width": 700,
-      "height": 500
+      "pyramidFallback": "suites"
+    },
+    "links": {
+      "report": "",
+      "dashboard": "",
+      "testops": "",
+      "build": ""
     }
   },
   "telegram": {
     "token": "",
-    "chat": ""
-  }
+    "chat": "",
+    "topic": "",
+    "replyTo": ""
+  },
+  "vector": "vector#e0cfe1d2"
 }
