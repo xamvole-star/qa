@@ -1,15 +1,16 @@
 {
   "base": {
     "project": "qa_all_test",
-    "environment": "",
-    "comment": "",
+    "environment": "Jenkins",
+    "comment": "Автоматизированное тестирование",
+    "reportLink": "http://localhost:8080/",
     "language": "ru",
     "allureFolder": "allure-report/",
-    "allureResultsFolder": "allure-results/",
+    "allureResultsFolder": "build/allure-results/",
     "enableChart": true,
     "darkMode": false,
+    "enableSuitesPublishing": true,
     "chart": {
-      "profile": "kit",
       "mode": "collage",
       "layout": "free",
       "width": 1410,
@@ -28,7 +29,7 @@
           "h": 4
         },
         {
-          "type": "durationDynamics",
+          "type": "statusDynamics",
           "x": 4,
           "y": 0,
           "w": 6,
@@ -39,39 +40,28 @@
           "x": 0,
           "y": 4,
           "w": 3,
-          "h": 3
+          "h": 6
         },
         {
           "type": "durations",
           "x": 3,
           "y": 4,
           "w": 4,
-          "h": 3,
-          "groupBy": "layer"
+          "h": 6
         },
         {
-          "type": "testsTable",
+          "type": "testResultSeverities",
           "x": 7,
           "y": 4,
           "w": 3,
-          "h": 4,
-          "id": "testsTable"
+          "h": 6
         }
       ],
       "pyramidFallback": "suites"
-    },
-    "links": {
-      "report": "",
-      "dashboard": "",
-      "testops": "",
-      "build": ""
     }
   },
   "telegram": {
     "token": "",
-    "chat": "",
-    "topic": "",
-    "replyTo": ""
-  },
-  "vector": "vector#e0cfe1d2"
+    "chat": ""
+  }
 }
